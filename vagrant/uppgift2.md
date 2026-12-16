@@ -2,7 +2,7 @@
 
 Med hjälp av Visual Studio Code (VS Code) ska vi spinna upp våra VMS:
     
-    - 1 server
+  - 1 server
     - 2 klienter
 
 ------------------
