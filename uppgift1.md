@@ -8,7 +8,7 @@ Har gjort följande steg för att skapa en NFS-server och två klienter:
     (alias vbox=VBoxManage   ---------> använder vbox istället för att skriva VBoxManage varje gång)
 
 - avinstallerade podman ps för att skapa mer utrymme och justerade minnes- och grafikstorlek
-'''bash
+
     podman system prune -a --volumes -f
     vbox modifyvm nfs_fildelare_rb --memory 1024 --cpus 1 --vram 16
     vbox modifyvm nfs_fildelare_rb --graphicscontroller vmsvga --accelerate3d off
