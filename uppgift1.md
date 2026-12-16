@@ -2,18 +2,18 @@
 
 Har gjort följande steg för att skapa en NFS-server och två klienter:
 
-- clonade en befintlig VM (OracleLinuxDB26) och döpte om den till nfs_fildelare_rb
+    - clonade en befintlig VM (OracleLinuxDB26) och döpte om den till nfs_fildelare_rb
 
     vbox clonevm OracleLinuxDB26 --name nfs_fildelare_rb --register
     (alias vbox=VBoxManage   ---------> använder vbox istället för att skriva VBoxManage varje gång)
 
-- avinstallerade podman ps för att skapa mer utrymme och justerade minnes- och grafikstorlek
+    - avinstallerade podman ps för att skapa mer utrymme och justerade minnes- och grafikstorlek
 
     podman system prune -a --volumes -f
     vbox modifyvm nfs_fildelare_rb --memory 1024 --cpus 1 --vram 16
     vbox modifyvm nfs_fildelare_rb --graphicscontroller vmsvga --accelerate3d off
 
-- clonade två nya VM, nfs_fildelare_client1 och nfs_fildelare_client2 från nfs_fildelare_rb (samma minne och storlek)
+    - clonade två nya VM, nfs_fildelare_client1 och nfs_fildelare_client2 från nfs_fildelare_rb (samma minne och storlek)
 
     vbox clonevm nfs_fildelare_rb --name nfs_fildelare_client1
     vbox clonevm nfs_fildelare_rb --name nfs_fildelare_client2
