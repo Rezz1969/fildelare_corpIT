@@ -19,4 +19,9 @@ tags
 # Persistent undo
 [._]*.un~
 
+<<<<<<< HEAD
+=======
+.env
+
+>>>>>>> fae46f70bebfd33a9a34546968873b771ed2ca33
 .vagrant
