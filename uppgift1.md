@@ -13,12 +13,55 @@ Har gjort följande steg för att skapa en NFS-server och två klienter:
         vbox modifyvm nfs_fildelare_rb --memory 1024 --cpus 1 --vram 16
         vbox modifyvm nfs_fildelare_rb --graphicscontroller vmsvga --accelerate3d off
 
+![kontrollerar minne](minne.png)
+
     - clonade två nya VM, nfs_fildelare_client1 och nfs_fildelare_client2 från nfs_fildelare_rb (samma minne och storlek)
 
         vbox clonevm nfs_fildelare_rb --name nfs_fildelare_client1
         vbox clonevm nfs_fildelare_rb --name nfs_fildelare_client2
 
-    - satte regler för NFS-servern och registrerade klienternas ip-nummer samt skapade mapp för att kunna dela data mellan NSF-servern och klienterna
+    - Lägger in ip-nummer för NFS-servern i hostdatorn för att kunna ssh:a till servern:
+
+![vim NFS-server](Screenshots/vim_nfs_server.png)
+
+## Installation
+
+    - Installerar nfs-utils och "enable:ar" nfs-server:
+        sudo dnf install -y nfs-utils
+        sudo systemctl enable --now nfs-server
+
+### Setup NFS
+
+    - Skapar directory under /srv i NFS-servern för att dela data:
+        sudo mkdir -p /srv/nfs/share
+        sudo chown $USER:$USER /srv/nfs/share
+
+    - sudo vim /etc/exports för att lägga in ip-nummer på client1 & client2:
+
+![sudo_vim](Screentshots/sudo_vim_etc.png)
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- satte regler för NFS-servern och registrerade klienternas ip-nummer samt skapade mapp för att kunna dela data mellan NSF-servern och klienterna
 
     - gav behörigheter till klienterna och registrerade NFS-serverns ip-nummer för att kunna komma åt den delade mappen
 
