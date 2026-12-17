@@ -38,8 +38,7 @@ Har gjort följande steg för att skapa en NFS-server och två klienter:
 
     - sudo vim /etc/exports för att lägga in ip-nummer på client1 & client2:
 
-![sudo_vim](Screentshots/sudo_vim_etc.png)
-        
+![sudo_vim](Screenshots/sudo_vim.png)        
 
 
 
