@@ -22,7 +22,7 @@ Har gjort följande steg för att skapa en NFS-server och två klienter:
 
     - Lägger in ip-nummer för NFS-servern i hostdatorn för att kunna ssh:a till servern:
 
-![vim NFS-server](Screenshots/vim_nfs_server.png)
+![vim_nfs_server](Screenshots/vim_nfs_server.png)
 
 ## Installation
 
