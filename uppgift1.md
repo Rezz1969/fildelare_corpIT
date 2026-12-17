@@ -13,7 +13,7 @@ Har gjort följande steg för att skapa en NFS-server och två klienter:
         vbox modifyvm nfs_fildelare_rb --memory 1024 --cpus 1 --vram 16
         vbox modifyvm nfs_fildelare_rb --graphicscontroller vmsvga --accelerate3d off
 
-![kontrollerar minne](minne.png)
+![kontrollera_minne](Screenshots/minne.png)
 
     - clonade två nya VM, nfs_fildelare_client1 och nfs_fildelare_client2 från nfs_fildelare_rb (samma minne och storlek)
 
