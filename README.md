@@ -13,6 +13,8 @@ Här nedan ser vi hur vi klonar en VM (OracleLinuxDB26) till NFS-servern (nfs_fi
 
 ![clonar VM](Screenshots/cloning.png)
 
+På samma sätt klonar vi 2 st. VM till våra klienter, nfs_fildelare_client1 & nfs_fildelare_client2
+
 Här nedan ser vi listan på samtliga VMs:
 
 ![listan på VMs](Screenshots/list_vms.png)
