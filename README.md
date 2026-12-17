@@ -9,10 +9,13 @@ Syftet med denna uppgift är att skapa en VM som ska agera NFS-server samt två 
 Dessa VM ska kunna kommunicera med varandra och ha en gemensam folder. Vi ska efter konfigurationer av olika slag och med
 hjälp av olika program, se till att filer och mappar som skapas i shared folder ska tilldelas samtliga VM och är synkade i samtliga system.
 
+Här nedan ser vi hur vi klonar en VM (OracleLinuxDB26) till NFS-servern (nfs_fildelare_rb):
+
+![clonar VM](Screenshots/cloning.png)
+
 Här nedan ser vi listan på samtliga VMs:
 
 ![listan på VMs](Screenshots/list_vms.png)
-
 
 Här ser vi listan på VMs som körs:
 
