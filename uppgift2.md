@@ -38,7 +38,7 @@ Med hjälp av Visual Studio Code (VS Code) ska vi spinna upp våra VMS:
 
     - vi testar och ssh:ar NFS-servern:
 
-![ssh](Screenshots/vagrant_ssh.ping)
+![ssh](Screenshots/vagrant_ssh.png)
 
     - testar och ping:ar både NFS-servern samt client1 & client2:
 
