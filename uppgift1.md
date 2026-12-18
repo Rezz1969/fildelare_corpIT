@@ -53,10 +53,7 @@ Har gjort följande steg för att skapa en NFS-server och två klienter:
         sudo mount -t nfs server-ip:/srv/nfs/share /mnt/nfs/share
 
 ![mount](Screenshots/mount.png)
-    
 
-    - satte regler för NFS-servern och registrerade klienternas ip-nummer samt skapade mapp för att kunna dela data mellan NSF-servern och klienterna
+    - testade och skapade mappar och filer i olika VMs för att se att dessa skapas automatiskt hos de andra VMs shared folder och är synkade:
 
-    - gav behörigheter till klienterna och registrerade NFS-serverns ip-nummer för att kunna komma åt den delade mappen
-
-    - testade och skapade mappar och filer i olika VMs för att se till att dessa skapas automatiskt hos de andra VMs shared folder     
+![sync](Screenshots/sync.png)
