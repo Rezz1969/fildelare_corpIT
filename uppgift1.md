@@ -45,7 +45,7 @@ Har gjort följande steg för att skapa en NFS-server och två klienter:
         sudo firewall-cmd --reload
         sudo firewall-cmd --infor-service=nfs
 
-#### På klientsidan behöver vi göra följande för både client1 & client2:
+### På klientsidan behöver vi göra följande för både client1 & client2:
 
     - installera nfs och mount:a den:
         sudo dnf install -y nfs-utils
