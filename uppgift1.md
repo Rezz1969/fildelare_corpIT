@@ -40,6 +40,21 @@ Har gjort följande steg för att skapa en NFS-server och två klienter:
 
 ![sudo_vim](Screenshots/sudo_vim_etc.png)      
 
+    - vi behöver öppna firewall för att lägga till NFS:
+        sudo firewall-cmd --permanent --add-service=nfs
+        sudo firewall-cmd --reload
+        sudo firewall-cmd --infor-service=nfs
+
+#### På klientsidan behöver vi göra följande för både client1 & client2:
+
+    - installera nfs och mount:a den:
+        sudo dnf install -y nfs-utils
+        sudo mkdir -p /mnt/nfs/share
+        sudo mount -t nfs server-ip:/srv/nfs/share /mnt/nfs/share
+
+![mount](Screenshots/mount.png)
+    
+
     - satte regler för NFS-servern och registrerade klienternas ip-nummer samt skapade mapp för att kunna dela data mellan NSF-servern och klienterna
 
     - gav behörigheter till klienterna och registrerade NFS-serverns ip-nummer för att kunna komma åt den delade mappen
