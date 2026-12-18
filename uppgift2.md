@@ -17,7 +17,9 @@ Med hjälp av Visual Studio Code (VS Code) ska vi spinna upp våra VMS:
  
     - skapar directory (mapp) Vagrant
  
-    - skapar vagrantfile där vi konfigurerar serverns hostname (nfs-server-iac) med tillhörande ip-nummer (192.168.56.10) samt våra klienters hostname (nfs-client1-iac & nfs-client2-iac) och tillhörande ip-nummer (192.168.56.50 / 192.168.56.60) (Konfigurationen finns i sin helhet under mappen "vagrant" och heter "Vagrantfile")
+    - skapar vagrantfile där vi konfigurerar serverns hostname (nfs-server-iac) med tillhörande ip-nummer (192.168.56.10) samt våra klienters hostname (nfs-client1-iac & nfs-client2-iac) och tillhörande ip-nummer (192.168.56.50 / 192.168.56.60)
+
+![vagrant_file](Screenshots/vagrant_file.png)
 
      - öppnar en ny terminal:
 
