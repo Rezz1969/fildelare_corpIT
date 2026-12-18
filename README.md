@@ -2,7 +2,7 @@
 
 Inlämningsuppgift Linux2
 
-Syfte:
+## Syfte
 
 Syftet med denna uppgift är att skapa en VM som ska agera NFS-server samt två andra VM som ska agera klienter.
 
