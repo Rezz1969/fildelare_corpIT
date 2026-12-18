@@ -17,8 +17,8 @@ Med hjälp av Visual Studio Code (VS Code) ska vi spinna upp våra VMS:
  
      - skapar directory (mapp) Vagrant
  
-     - skapar vagrantfile där vi konfigurerar serverns hostname (nfs-server-iac) med tillhörande ip-nummer (192.168.56.10)     samt våra klienters hostname (nfs-client1-iac & nfs-client2-iac) och tillhörande ip-nummer (192.168.56.50 / 192.168.56.6    0)
- 
+     - skapar vagrantfile där vi konfigurerar serverns hostname (nfs-server-iac) med tillhörande ip-nummer (192.168.56.10) samt våra klienters hostname (nfs-client1-iac & nfs-client2-iac) och tillhörande ip-nummer (192.168.56.50 / 192.168.56.60) (Konfigurationen finns i sin helhet under mappen "vagrant" och heter "Vagrantfile")
+
      - kör vagrant up och väntar tills programmet jobbat klart
 
 ![vagrant_up](Screenshots/vagrant_up1.png)
@@ -27,4 +27,16 @@ Med hjälp av Visual Studio Code (VS Code) ska vi spinna upp våra VMS:
      - skriver "vagrant status" för att se att samtliga nfs körs
 
 ![vagrant_status](Screenshots/vagrant_status.png)
+
+    - vi testar och ssh:ar NFS-servern:
+
+![ssh](Screenshots/vagrant_ssh.ping)
+
+    - testar och ping:ar både NFS-servern samt client1 & client2:
+
+![ping_server](Screenshots/ping_server.png)
+![ping_client](Screenshots/ping_client.png)
+
+    - Kan stoppa ping med Ctrl + c eller pausa med Ctrl + z (jobbar fortfarande i bakgrunden)
+
 
