@@ -1,13 +1,17 @@
 # Uppgift 2 - Vagrant
  
- Med hjälp av Visual Studio Code (VS Code) ska vi spinna upp våra VMS:
+Med hjälp av Visual Studio Code (VS Code) ska vi spinna upp våra VMS:
  
      - 1 server
      - 2 klienter
  
  ------------------
  
-     - öppnar programmet och hämtar foldern "fildelare_corpIT"
+Laddar ner VS Code:
+
+![vs-code](Screenshots/vs_code.png)     
+
+- öppnar programmet och hämtar foldern "fildelare_corpIT"
  
      - skapar directory (mapp) Vagrant
  
